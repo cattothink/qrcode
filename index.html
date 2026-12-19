@@ -301,7 +301,7 @@
           <rect x="3" y="14" width="7" height="7"></rect>
         </svg>
       </div>
-      <h1>QR Code 產生器</h1>
+      <h1>QR Code產生器</h1>
       <p>貼上連結，立即生成高畫質JPG圖檔</p>
     </div>
 
@@ -318,7 +318,7 @@
           type="text" 
           id="urlInput" 
           class="url-input" 
-          placeholder="請在此貼上連結 (例: https://...)" 
+          placeholder="請貼上連結" 
           autocomplete="off" 
           autofocus
         />
@@ -356,7 +356,7 @@
           <polyline points="7 10 12 15 17 10"></polyline>
           <line x1="12" y1="15" x2="12" y2="3"></line>
         </svg>
-        下載 JPG 圖片
+        下載JPG圖片
       </button>
 
       <div class="secondary-grid">
@@ -379,7 +379,7 @@
     </div>
 
     <div class="footer">
-      無外框白邊 ‧ 高解析度 JPG ‧ 純本機運算
+      無外框白邊 ‧ 高解析度JPG
     </div>
   </div>
 
@@ -460,7 +460,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         exportCanvas.height = exportSize;
         const ctx = exportCanvas.getContext('2d');
 
-        // 純白底色 (JPG 底色)
+        // 純白底色 (JPG底色)
         ctx.fillStyle = '#FFFFFF';
         ctx.fillRect(0, 0, exportSize, exportSize);
 
@@ -528,7 +528,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       const timestamp = `${now.getFullYear()}${pad(now.getMonth()+1)}${pad(now.getDate())}_${pad(now.getHours())}${pad(now.getMinutes())}${pad(now.getSeconds())}`;
       const filename = `qrcode_${timestamp}.jpg`;
 
-      // 導出為優質 JPG (品質 0.95)
+      // 導出為優質JPG (品質 0.95)
       currentExportCanvas.toBlob((blob) => {
         const a = document.createElement('a');
         const url = URL.createObjectURL(blob);
@@ -552,7 +552,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
           showToast('✓ 已複製圖片到剪貼簿！');
         });
       } catch (err) {
-        showToast('瀏覽器限制，請點擊「下載 JPG」');
+        showToast('瀏覽器限制，請點擊「下載JPG」');
       }
     });
 
